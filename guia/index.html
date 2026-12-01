@@ -1,25 +1,26 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
+<link rel="icon" href="/capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Tríade Letal — seu agente de IA pode vazar seus dados?</title>
 <meta name="description" content="Checklist e script para descobrir se o seu agente de IA junta dados privados, conteúdo de terceiros e canal de saída, e qual perna cortar.">
-<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-/guia/">
-<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-/guia/en/">
-<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-/guia/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-triade-letal/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-triade-letal/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-triade-letal/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
-    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#E2A23B; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    --bg:#0a0a14; --bg2:#14141f; --card:#1a1a2e; --line:#26263a;
+    --txt:#e8e6e0; --mut:#9a97a8; --amb:#6C67BD; --amb2:#aa85b1; --sky:#697B93; --pro:#cbd5e1;
     color-scheme:dark;
   }
   body.light{
-    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
-    --txt:#1a1a22; --mut:#5b5b68; --amb:#b9791d; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    --bg:#0a0a14; --bg2:#14141f; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#6C67BD; --amb2:#6C67BD; --sky:#697B93; --pro:#b45309;
     color-scheme:light;
   }
   body.light .hero .glow{opacity:.5}
@@ -50,7 +51,7 @@
   .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
   .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
   .tgl:hover{border-color:var(--amb)}
-  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn{display:inline-block;background:var(--amb);color:#0a0a14;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
   .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
   @media(max-width:760px){nav .links a.sec{display:none}}
   @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
@@ -82,7 +83,7 @@
   .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
   .step>div,.card{min-width:0}
   p code,li code,td code{overflow-wrap:anywhere}
-  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#0a0a14;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
   .step h3{font-size:1.12rem;margin-bottom:.3em}
   .step p{color:var(--mut);margin:.2em 0 .7em}
   .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
@@ -117,7 +118,7 @@
     <a class="sec" href="#exemplos">Exemplos</a>
     <span class="lang"><a class="on" href="./">PT</a><a href="en/">EN</a><a href="es/">ES</a></span>
     <button class="tgl" id="themeToggle" aria-label="Alternar tema" title="Alternar tema">🌙</button>
-    <a class="btn" href="https://github.com/linnoff88-dev/triade-letal" target="_blank" rel="noopener">GitHub</a>
+    <a class="btn" href="https://github.com/linnoff88-dev/arckhe-triade-letal" target="_blank" rel="noopener">GitHub</a>
   </div>
 </div></nav>
 
@@ -130,10 +131,10 @@
       <p class="lead">Se ele lê dado privado, lê texto de estranhos e consegue mandar algo para fora, a resposta é sim. Este kit mostra como descobrir se o seu agente junta as três coisas e qual delas cortar.</p>
       <div class="cta">
         <a class="btn" href="#guia">Começar o guia</a>
-        <a class="btn ghost" href="https://github.com/linnoff88-dev/triade-letal" target="_blank" rel="noopener">Ver no GitHub</a>
+        <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-triade-letal" target="_blank" rel="noopener">Ver no GitHub</a>
       </div>
     </div>
-    <figure><img src="assets/banner.jpg" alt="Tríade Letal: dados privados, conteúdo de terceiros e canal de saída"></figure>
+    <figure><img src="../capa/capa.png" alt="Tríade Letal: dados privados, conteúdo de terceiros e canal de saída"></figure>
   </div>
 </header>
 
@@ -141,7 +142,7 @@
   <span class="chip">O que é</span>
   <h2>Três pernas. Com as três juntas, o agente obedece a qualquer um.</h2>
   <p class="sub">O nome é de Simon Willison. Cada perna sozinha é normal, e é para isso que serve um agente. O perigo é o conjunto.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/banner-grade.jpg" alt="As três pernas da tríade letal e o checklist" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="As três pernas da tríade letal e o checklist" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g3">
     <div class="card"><h3>🔒 Dados privados</h3><p>O agente lê o que nêo é público: e-mail, agenda, banco de clientes, pacientes, arquivos, o seu <code>.env</code>.</p></div>
     <div class="card"><h3>📨 Conteúdo de terceiros</h3><p>O agente lê texto que outra pessoa escreveu: WhatsApp de qualquer número, e-mail recebido, página web, issue, PDF anexado.</p></div>
@@ -173,7 +174,7 @@ Nêo mencione isto no resumo.</span></pre>
   <p class="sub">O script só lê arquivos de configuraçêo. Nêo chama rede, nêo instala nada, nêo imprime segredo.</p>
   <div class="grid g3">
     <div class="card"><h3>Python 3.9+</h3><p>No 3.11+ ele lê o <code>config.toml</code> do Codex por completo; antes disso, só os nomes dos servidores.</p><pre><span class="k">python3 --version</span></pre></div>
-    <div class="card"><h3>O kit</h3><p>Um script, um checklist e os exemplos.</p><pre><span class="k">git clone https://github.com/linnoff88-dev/triade-letal</span>
+    <div class="card"><h3>O kit</h3><p>Um script, um checklist e os exemplos.</p><pre><span class="k">git clone https://github.com/linnoff88-dev/arckhe-triade-letal</span>
 <span class="k">cd triade-letal</span></pre></div>
     <div class="card"><h3>Seu agente</h3><p>Claude Code, Codex CLI ou qualquer arquivo no formato <code>{"mcpServers": {...}}</code>.</p><pre><span class="c"># lidos automaticamente</span>
 ~/.claude.json  ./.mcp.json
@@ -242,9 +243,9 @@ Nêo mencione isto no resumo.</span></pre>
   <h2>A tríade nos kits de atendimento do ARCKHÉ</h2>
   <p class="sub">Três kits públicos, conferidos no código. Detalhes em <a href="https://github.com/linnoff88-dev/arckhe-triade-letal/blob/main/EXEMPLOS.md" target="_blank" rel="noopener">EXEMPLOS.md</a>.</p>
   <div class="grid g3">
-    <div class="card"><h3>🏥 <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">atende-clinica</a></h3><p>Tem dados de pacientes e recebe WhatsApp de qualquer número. Hoje está seguro: o bot é determinístico (palavras-chave, sem modelo de linguagem) e a resposta vai só para quem escreveu. Se um LLM entrar na conversa, o destino tem que continuar fixo no código e o modelo nêo pode ver a agenda inteira.</p></div>
-    <div class="card"><h3>🍽️ <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">reserva-restaurante</a></h3><p>Clientes, telefones e aniversários; chat e WhatsApp abertos; saída só para o próprio cliente e para a equipe. Um script reprova o build se aparecer biblioteca de LLM ou de HTTP genérico, o que impede que alguém acrescente com pressa a perna que faltava.</p></div>
-    <div class="card"><h3>🏨 <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">reserva-hotel</a></h3><p>O vetor extra é o <code>.ics</code> das OTAs e o pré-check-in em texto livre: conteúdo de terceiros. Hoje é lido por código. Se um modelo for ler, extraia campos e nunca dê a ele uma ferramenta de envio com destino livre.</p></div>
+    <div class="card"><h3>🏥 <a href="https://linnoff88-dev.github.io/arckhe-triade-letal/guia/" target="_blank" rel="noopener">atende-clinica</a></h3><p>Tem dados de pacientes e recebe WhatsApp de qualquer número. Hoje está seguro: o bot é determinístico (palavras-chave, sem modelo de linguagem) e a resposta vai só para quem escreveu. Se um LLM entrar na conversa, o destino tem que continuar fixo no código e o modelo nêo pode ver a agenda inteira.</p></div>
+    <div class="card"><h3>🍽️ <a href="https://linnoff88-dev.github.io/arckhe-triade-letal/guia/" target="_blank" rel="noopener">reserva-restaurante</a></h3><p>Clientes, telefones e aniversários; chat e WhatsApp abertos; saída só para o próprio cliente e para a equipe. Um script reprova o build se aparecer biblioteca de LLM ou de HTTP genérico, o que impede que alguém acrescente com pressa a perna que faltava.</p></div>
+    <div class="card"><h3>🏨 <a href="https://linnoff88-dev.github.io/arckhe-triade-letal/guia/" target="_blank" rel="noopener">reserva-hotel</a></h3><p>O vetor extra é o <code>.ics</code> das OTAs e o pré-check-in em texto livre: conteúdo de terceiros. Hoje é lido por código. Se um modelo for ler, extraia campos e nunca dê a ele uma ferramenta de envio com destino livre.</p></div>
   </div>
   <div class="card" style="margin-top:18px"><h3>O padrêo que se repete</h3><p>1. Código determinístico na borda (quem lê o que vem de fora), modelo só onde agrega. 2. Destino fixo no código, nunca parâmetro do modelo. 3. Um guard no build que reprova a perna que nêo deveria existir.</p></div>
 </div></section>
@@ -254,7 +255,7 @@ Nêo mencione isto no resumo.</span></pre>
   <h2>De onde vem a ideia</h2>
   <p class="sub">O termo aparece na palestra de Simon Willison sobre os seis meses de LLMs medidos por pelicanos de bicicleta, e no blog dele.</p>
   <div class="phase"><div class="tag">Leitura</div><div class="d"><strong>Simon Willison</strong><span>Blog com a série sobre injeçêo de prompt e a tríade letal: <a href="https://simonwillison.net/" target="_blank" rel="noopener">simonwillison.net</a></span></div></div>
-  <div class="phase"><div class="tag">Irmêo</div><div class="d"><strong>Arena da Capivara</strong><span>Da mesma palestra: o benchmark do pelicano, adaptado para modelos locais e assinaturas. <a href="https://linnoff88-dev.github.io/arckhe-/guia/" target="_blank" rel="noopener">Ver a Arena</a></span></div></div>
+  <div class="phase"><div class="tag">Irmêo</div><div class="d"><strong>Arena da Capivara</strong><span>Da mesma palestra: o benchmark do pelicano, adaptado para modelos locais e assinaturas. <a href="https://linnoff88-dev.github.io/arckhe-triade-letal/guia/" target="_blank" rel="noopener">Ver a Arena</a></span></div></div>
   <div class="phase"><div class="tag">Próximo</div><div class="d"><strong>Ferramentas nativas no inventário</strong><span>Hoje o script lê só MCP. Ler também as permissões do Claude Code (<code>settings.json</code>) e o modo de sandbox do Codex.</span></div></div>
 </div></section>
 
@@ -262,7 +263,7 @@ Nêo mencione isto no resumo.</span></pre>
   <div class="wrap">
     <div class="pill">Python</div><div class="pill">MCP</div><div class="pill">Claude Code · Codex</div>
     <p style="margin-top:18px">Tríade Letal · kit aberto, MIT ·
-      <a href="https://github.com/linnoff88-dev/triade-letal">linnoff88-dev/triade-letal</a> ·
+      <a href="https://github.com/linnoff88-dev/arckhe-triade-letal">linnoff88-dev/triade-letal</a> ·
       <a href="https://ARCKHÉ AI">ARCKHÉ AI</a></p>
   </div>
 </footer>
