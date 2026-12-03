@@ -36,4 +36,4 @@ El script solo lee archivos de configuración (`~/.claude.json`, `./.mcp.json`, 
 
 Inspirado en la charla de Simon Willison sobre los últimos seis meses de LLMs. Proyecto hermano: [Arena del Capibara](https://linnoff88-dev.github.io/arckhe-triade-letal/guia/es/).
 
-Licencia MIT · [ARCKHÉ AI](https://ARCKHÉ AI)
+Licencia MIT · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)

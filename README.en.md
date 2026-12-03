@@ -36,4 +36,4 @@ The script only reads configuration files (`~/.claude.json`, `./.mcp.json`, `~/.
 
 Inspired by Simon Willison's talk on the last six months in LLMs. Sister project: [Capybara Arena](https://linnoff88-dev.github.io/arckhe-triade-letal/guia/en/).
 
-MIT license · [ARCKHÉ AI](https://ARCKHÉ AI)
+MIT license · [ARCKHÉ AI](https://linnoff88-dev.github.io/arckhe-ai/)
