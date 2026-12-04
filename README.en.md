@@ -1,6 +1,6 @@
 # Lethal Trifecta
 
-[![Lethal Trifecta](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-triade-letal/guia/en/)
+[![Lethal Trifecta](https://linnoff88-dev.github.io/arckhe-triade-letal/guia/)](https://linnoff88-dev.github.io/arckhe-triade-letal/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
